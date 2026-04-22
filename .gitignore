@@ -1,0 +1,26 @@
+config.py
+outputs/
+output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments (pip dependencies live here)
+.venv/
+venv/
+env/
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor junk
+.DS_Store
+.vscode/
